@@ -1,20 +1,20 @@
 {
-  "name": "ttach",
-  "package": "ttach",
-  "version": "1.0.0",
-  "title": "مكتبة ttach — مكتبة ttach للغة APL للغة APL",
-  "description": "مكتبة ttach للغة APL. كلمات عربية للغة APL تلف حزمة ttach.",
-  "entry": "ttach_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ttach"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ttach"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ttach"
+ "name": "ttach",
+ "package": "ttach",
+ "version": "1.0.0",
+ "title": "مكتبة ttach للغة APL",
+ "description": "مكتبة ttach للغة APL. كلمات عربية للغة APL تلف حزمة ttach.",
+ "entry": "ttach_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ttach"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ttach"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ttach"
 }

@@ -3,7 +3,7 @@
  "package": "ttach",
  "version": "1.0.0",
  "title": "مكتبة ttach للغة APL",
- "description": "مكتبة ttach للغة APL. كلمات عربية للغة APL تلف حزمة ttach.",
+ "description": "تعزيز الصور وقت الاختبار في PyTorch بأسماء عربية: التحويلات والطبقات.",
  "entry": "ttach_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

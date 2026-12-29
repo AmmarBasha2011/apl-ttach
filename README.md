@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ttach للغة APL
 
 مكتبة ttach للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ttach`.
